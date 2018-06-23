@@ -1,6 +1,9 @@
-一轻量级http游戏服务器端
+一轻量级 http 游戏服务器端，json 作为数据协议，游戏运行时所有玩家数据从内存获取，玩家数据 每5分钟落地到 mysql
 
-**db设计**: 
+***
+
+
+db设计: 
 
 * demo-ins-x: 实例库
 
@@ -10,13 +13,16 @@
 ***
 包结构：
 * `com.ppgames.core`: 核心部分
-
-* `com.ppgames.demo`: 游戏demo
-
+* `com.ppgames.demo`: 游戏demo，一个简单的经营挂机，比拼类游戏
+* `com.ppgames.demo.model.handler`: 具体的消息处理逻辑，每1个类对应一条消息
+* `com.ppgames.demo.model.battle`: 战斗比拼模块
+* `com.ppgames.demo.model.chat`: 简单聊天
+* `com.ppgames.demo.model.quest`: 任务
 * `com.ppgames.util`: 工具集
 ***
 
-主要类：
+主要组件：
+* `GameContextListener` & `GameInitializer` : 游戏初始化
 
 * `GateWay`: 网关，接收http消息
 
@@ -30,9 +36,11 @@
 
 * `HeartBeat`: 客户端心跳，间隔可配
 
-* `DbSaveTask`: db落地线程，每5分钟存库
+* `DbSaveTask`: db落地任务，每5分钟内存数据存库
 
-* `LogTask`: 日志线程
+* `LogTask`: 日志任务
+
+* `AsynService`: 线程池
 
 ***
 
@@ -41,5 +49,7 @@
 * 消息重新封装
 
 * 缓存结构优化
+
+* 包结构整理
 
 * 整理wiki
