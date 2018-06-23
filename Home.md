@@ -34,7 +34,7 @@ db设计:
 
 * `GameActs`: 业务逻辑集合
 
-* `HeartBeat`: 客户端心跳，间隔可配
+* `HeartBeat`: 客户端心跳包
 
 * `DbSaveTask`: db落地任务，每5分钟内存数据存库
 
