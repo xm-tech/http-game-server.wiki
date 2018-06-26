@@ -12,13 +12,13 @@ db设计:
  
 ***
 包结构：
-* `com.ppgames.core`: 核心部分
-* `com.ppgames.demo`: 游戏demo，一个简单的经营挂机，比拼类游戏
-* `com.ppgames.demo.model.handler`: 具体的消息处理逻辑，每1个类对应一条消息
-* `com.ppgames.demo.model.battle`: 战斗比拼模块
-* `com.ppgames.demo.model.chat`: 简单聊天
-* `com.ppgames.demo.model.quest`: 任务
-* `com.ppgames.util`: 工具集
+* `com.xxgames.core`: 核心部分
+* `com.xxgames.demo`: 游戏demo，一个简单的经营挂机，比拼类游戏
+* `com.xxgames.demo.model.handler`: 具体的消息处理逻辑，每1个类对应一条消息
+* `com.xxgames.demo.model.battle`: 战斗比拼模块
+* `com.xxgames.demo.model.chat`: 简单聊天
+* `com.xxgames.demo.model.quest`: 任务
+* `com.xxgames.util`: 工具集
 ***
 
 主要组件：
